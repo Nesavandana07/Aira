@@ -1,0 +1,24 @@
+[package]
+name = "aira-companion"
+version = "0.1.0"
+description = "Aira — AI Fairy Personal Companion (Windows Overlay + Android Companion)"
+authors = ["Aira"]
+edition = "2021"
+
+[lib]
+name = "aira_companion_lib"
+crate-type = ["staticlib", "cdylib", "rlib"]
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+tauri = { version = "2", features = ["tray-icon", "macos-private-api"] }
+tauri-plugin-notification = "2"
+tauri-plugin-opener = "2"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+
+[target.'cfg(not(any(target_os = "android", target_os = "ios")))'.dependencies]
+tauri-plugin-global-shortcut = "2"
+keyring = "3"

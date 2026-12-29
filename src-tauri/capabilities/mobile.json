@@ -1,0 +1,12 @@
+{
+  "$schema": "../gen/schemas/mobile-schema.json",
+  "identifier": "mobile",
+  "description": "Android companion permissions (local notifications, app links)",
+  "platforms": ["android", "iOS"],
+  "windows": ["main"],
+  "permissions": [
+    "notification:default",
+    "notification:allow-request-permission",
+    "notification:allow-notify"
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "source": "media_1798530427093_ba39b534.jpg",
+  "sheetSize": {
+    "width": 864,
+    "height": 1152
+  },
+  "backgroundRgb": [
+    245.0,
+    244.0,
+    239.0
+  ],
+  "method": "floodfill_matting",
+  "poses": {
+    "idle": {
+      "file": "/aira/idle.png",
+      "width": 353,
+      "height": 519,
+      "sourceBox": {
+        "x0": 0,
+        "y0": 67,
+        "x1": 408,
+        "y1": 608
+      }
+    },
+    "flying": {
+      "file": "/aira/flying.png",
+      "width": 400,
+      "height": 502,
+      "sourceBox": {
+        "x0": 408,
+        "y0": 67,
+        "x1": 864,
+        "y1": 608
+      }
+    },
+    "speaking": {
+      "file": "/aira/speaking.png",
+      "width": 367,
+      "height": 424,
+      "sourceBox": {
+        "x0": 0,
+        "y0": 647,
+        "x1": 432,
+        "y1": 1090
+      }
+    },
+    "pointing": {
+      "file": "/aira/pointing.png",
+      "width": 388,
+      "height": 408,
+      "sourceBox": {
+        "x0": 432,
+        "y0": 647,
+        "x1": 864,
+        "y1": 1090
+      }
+    }
+  }
+}
